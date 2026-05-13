@@ -1,0 +1,67 @@
+com.example.arogyanidhi.app-profileinstaller-1.3.0-0 C:\Users\HP\.gradle\caches\9.0.0\transforms\001e5a93b4f13abbcc4d044e8c9bfb71\transformed\profileinstaller-1.3.0\res
+com.example.arogyanidhi.app-navigation-compose-2.7.5-1 C:\Users\HP\.gradle\caches\9.0.0\transforms\0d3e54a18d84fb8c3d5d665261cb8d1d\transformed\navigation-compose-2.7.5\res
+com.example.arogyanidhi.app-lifecycle-livedata-core-2.6.2-2 C:\Users\HP\.gradle\caches\9.0.0\transforms\0d6b020e45c254e5fe8352ce0fcad24d\transformed\lifecycle-livedata-core-2.6.2\res
+com.example.arogyanidhi.app-ui-graphics-release-3 C:\Users\HP\.gradle\caches\9.0.0\transforms\101a72a61662653adeb033aa7b50d5e5\transformed\ui-graphics-release\res
+com.example.arogyanidhi.app-navigation-common-ktx-2.7.5-4 C:\Users\HP\.gradle\caches\9.0.0\transforms\12b86756b15995503fd7af2f753dba00\transformed\navigation-common-ktx-2.7.5\res
+com.example.arogyanidhi.app-lifecycle-viewmodel-compose-2.6.2-5 C:\Users\HP\.gradle\caches\9.0.0\transforms\14efe9fd258e518156bb8c9924d3c0db\transformed\lifecycle-viewmodel-compose-2.6.2\res
+com.example.arogyanidhi.app-savedstate-ktx-1.2.1-6 C:\Users\HP\.gradle\caches\9.0.0\transforms\1c113bad1a7baf1c1d2d8b96c5348b82\transformed\savedstate-ktx-1.2.1\res
+com.example.arogyanidhi.app-runtime-release-7 C:\Users\HP\.gradle\caches\9.0.0\transforms\2684115462ef2adb0fdb8981bea5fa64\transformed\runtime-release\res
+com.example.arogyanidhi.app-ui-geometry-release-8 C:\Users\HP\.gradle\caches\9.0.0\transforms\280303aa0be0f06457feef97bec55cf0\transformed\ui-geometry-release\res
+com.example.arogyanidhi.app-annotation-experimental-1.3.1-9 C:\Users\HP\.gradle\caches\9.0.0\transforms\2bf29ceef48e7e4e86015984339cd7a0\transformed\annotation-experimental-1.3.1\res
+com.example.arogyanidhi.app-ui-test-manifest-1.5.4-10 C:\Users\HP\.gradle\caches\9.0.0\transforms\35c7cdf456f07d0a8ae328d482680090\transformed\ui-test-manifest-1.5.4\res
+com.example.arogyanidhi.app-play-services-base-18.1.0-11 C:\Users\HP\.gradle\caches\9.0.0\transforms\360853231332d2d17b13d7777b6ddbf4\transformed\play-services-base-18.1.0\res
+com.example.arogyanidhi.app-activity-ktx-1.8.1-12 C:\Users\HP\.gradle\caches\9.0.0\transforms\3764ffd958ce6f00e83ff7ecfade13c1\transformed\activity-ktx-1.8.1\res
+com.example.arogyanidhi.app-foundation-layout-release-13 C:\Users\HP\.gradle\caches\9.0.0\transforms\427b1e3a787b843099d05e10f4688f3a\transformed\foundation-layout-release\res
+com.example.arogyanidhi.app-browser-1.4.0-14 C:\Users\HP\.gradle\caches\9.0.0\transforms\45f8b546574d384d63bf67a1a8a591f3\transformed\browser-1.4.0\res
+com.example.arogyanidhi.app-ui-tooling-preview-release-15 C:\Users\HP\.gradle\caches\9.0.0\transforms\5951c84c7a0f19f725b4dd142f9e70ac\transformed\ui-tooling-preview-release\res
+com.example.arogyanidhi.app-hilt-navigation-1.1.0-16 C:\Users\HP\.gradle\caches\9.0.0\transforms\5a62ee2c9aa9e658bf04cf7cff68bd34\transformed\hilt-navigation-1.1.0\res
+com.example.arogyanidhi.app-core-runtime-2.2.0-17 C:\Users\HP\.gradle\caches\9.0.0\transforms\5ac211a0352490fe89cc78c8df2815c3\transformed\core-runtime-2.2.0\res
+com.example.arogyanidhi.app-fragment-1.5.1-18 C:\Users\HP\.gradle\caches\9.0.0\transforms\5bcc9c4c0f50117c23430c5969cd671e\transformed\fragment-1.5.1\res
+com.example.arogyanidhi.app-activity-1.8.1-19 C:\Users\HP\.gradle\caches\9.0.0\transforms\5e59fd76270449b20511e8fac32c8e58\transformed\activity-1.8.1\res
+com.example.arogyanidhi.app-room-runtime-2.6.1-20 C:\Users\HP\.gradle\caches\9.0.0\transforms\638d2a597ac25593af052d5f5ef54167\transformed\room-runtime-2.6.1\res
+com.example.arogyanidhi.app-maps-compose-4.3.0-21 C:\Users\HP\.gradle\caches\9.0.0\transforms\64f32803fa238cc61720ba2243c8e62b\transformed\maps-compose-4.3.0\res
+com.example.arogyanidhi.app-core-1.12.0-22 C:\Users\HP\.gradle\caches\9.0.0\transforms\663dfdecc7bda0b702ad34509c14f9b8\transformed\core-1.12.0\res
+com.example.arogyanidhi.app-navigation-runtime-ktx-2.7.5-23 C:\Users\HP\.gradle\caches\9.0.0\transforms\6a8aa7189baab312b8e66bc121075a14\transformed\navigation-runtime-ktx-2.7.5\res
+com.example.arogyanidhi.app-savedstate-1.2.1-24 C:\Users\HP\.gradle\caches\9.0.0\transforms\6ab677328838398b2145d9cec90f1251\transformed\savedstate-1.2.1\res
+com.example.arogyanidhi.app-material-icons-core-release-25 C:\Users\HP\.gradle\caches\9.0.0\transforms\6c8e973cddc956c01b43e9d8ce20ae26\transformed\material-icons-core-release\res
+com.example.arogyanidhi.app-hilt-navigation-compose-1.1.0-26 C:\Users\HP\.gradle\caches\9.0.0\transforms\6e8bbd50aad0a4830f92a0c65e74bee2\transformed\hilt-navigation-compose-1.1.0\res
+com.example.arogyanidhi.app-sqlite-2.4.0-27 C:\Users\HP\.gradle\caches\9.0.0\transforms\6ed2d5f77d6a680e1f437a634e02bc28\transformed\sqlite-2.4.0\res
+com.example.arogyanidhi.app-lifecycle-livedata-2.6.2-28 C:\Users\HP\.gradle\caches\9.0.0\transforms\745a1468cb97a5ac9c56e02cf2b35d9b\transformed\lifecycle-livedata-2.6.2\res
+com.example.arogyanidhi.app-ui-text-release-29 C:\Users\HP\.gradle\caches\9.0.0\transforms\80783810b93d4633647924b4af19ac1c\transformed\ui-text-release\res
+com.example.arogyanidhi.app-foundation-release-30 C:\Users\HP\.gradle\caches\9.0.0\transforms\8d09fd3c3074ff8b2ce5a31369e36e51\transformed\foundation-release\res
+com.example.arogyanidhi.app-lifecycle-viewmodel-2.6.2-31 C:\Users\HP\.gradle\caches\9.0.0\transforms\91172e9aaf8eb0420e5f9c5234beadb2\transformed\lifecycle-viewmodel-2.6.2\res
+com.example.arogyanidhi.app-ui-unit-release-32 C:\Users\HP\.gradle\caches\9.0.0\transforms\92dd6d32214cf444f73df1d8399196ba\transformed\ui-unit-release\res
+com.example.arogyanidhi.app-room-ktx-2.6.1-33 C:\Users\HP\.gradle\caches\9.0.0\transforms\93c3cfbecb059102be1b7a114eafb2d8\transformed\room-ktx-2.6.1\res
+com.example.arogyanidhi.app-ui-tooling-release-34 C:\Users\HP\.gradle\caches\9.0.0\transforms\953a44d394f15c0e963bd3b660950a3b\transformed\ui-tooling-release\res
+com.example.arogyanidhi.app-lifecycle-viewmodel-ktx-2.6.2-35 C:\Users\HP\.gradle\caches\9.0.0\transforms\a097d59f4bf9d023119931deecd0e1c6\transformed\lifecycle-viewmodel-ktx-2.6.2\res
+com.example.arogyanidhi.app-material-release-36 C:\Users\HP\.gradle\caches\9.0.0\transforms\a1d6c21b239856dbd775d3551077ce5a\transformed\material-release\res
+com.example.arogyanidhi.app-material3-1.1.2-37 C:\Users\HP\.gradle\caches\9.0.0\transforms\a44566a1032a01714f50e2c1aed96adf\transformed\material3-1.1.2\res
+com.example.arogyanidhi.app-emoji2-1.4.0-38 C:\Users\HP\.gradle\caches\9.0.0\transforms\aa1e86a0d854ec0bf6d77a3ef8dfe1d5\transformed\emoji2-1.4.0\res
+com.example.arogyanidhi.app-customview-poolingcontainer-1.0.0-39 C:\Users\HP\.gradle\caches\9.0.0\transforms\aa3cb1a8b8b7f0bdb2a192bd049c97be\transformed\customview-poolingcontainer-1.0.0\res
+com.example.arogyanidhi.app-runtime-saveable-release-40 C:\Users\HP\.gradle\caches\9.0.0\transforms\aaf8940116433632af2f60caf955597e\transformed\runtime-saveable-release\res
+com.example.arogyanidhi.app-firebase-common-20.4.2-41 C:\Users\HP\.gradle\caches\9.0.0\transforms\abc0ec1f1118eb1d7f5974c1556fb5cc\transformed\firebase-common-20.4.2\res
+com.example.arogyanidhi.app-startup-runtime-1.1.1-42 C:\Users\HP\.gradle\caches\9.0.0\transforms\aea7234f4160f4ffab1530020f7ba9d7\transformed\startup-runtime-1.1.1\res
+com.example.arogyanidhi.app-play-services-basement-18.1.0-43 C:\Users\HP\.gradle\caches\9.0.0\transforms\bb1d341c7628169c76b0fed79dcfa0ca\transformed\play-services-basement-18.1.0\res
+com.example.arogyanidhi.app-ui-util-release-44 C:\Users\HP\.gradle\caches\9.0.0\transforms\c6e20e291482ba4f931fa2134d7b92be\transformed\ui-util-release\res
+com.example.arogyanidhi.app-sqlite-framework-2.4.0-45 C:\Users\HP\.gradle\caches\9.0.0\transforms\ce58941ab2950443f4f6136900a444af\transformed\sqlite-framework-2.4.0\res
+com.example.arogyanidhi.app-animation-core-release-46 C:\Users\HP\.gradle\caches\9.0.0\transforms\d5b9957ee8f695d1fbba8168dcba5c19\transformed\animation-core-release\res
+com.example.arogyanidhi.app-lifecycle-process-2.6.2-47 C:\Users\HP\.gradle\caches\9.0.0\transforms\d70fc94f07c664f46033bd6652f70050\transformed\lifecycle-process-2.6.2\res
+com.example.arogyanidhi.app-lifecycle-runtime-2.6.2-48 C:\Users\HP\.gradle\caches\9.0.0\transforms\d98cb7ee8dea9d6741a1e1b87e9bb33c\transformed\lifecycle-runtime-2.6.2\res
+com.example.arogyanidhi.app-navigation-runtime-2.7.5-49 C:\Users\HP\.gradle\caches\9.0.0\transforms\db65a5bbaa183c78b664935aaf76eda5\transformed\navigation-runtime-2.7.5\res
+com.example.arogyanidhi.app-play-services-maps-18.2.0-50 C:\Users\HP\.gradle\caches\9.0.0\transforms\de3ba9249dff2dd47253c2525d9775f7\transformed\play-services-maps-18.2.0\res
+com.example.arogyanidhi.app-navigation-common-2.7.5-51 C:\Users\HP\.gradle\caches\9.0.0\transforms\defa7d046070d74e18daf31e85dfc19d\transformed\navigation-common-2.7.5\res
+com.example.arogyanidhi.app-lifecycle-viewmodel-savedstate-2.6.2-52 C:\Users\HP\.gradle\caches\9.0.0\transforms\e03b82cca5559b96b5f10557bea462ff\transformed\lifecycle-viewmodel-savedstate-2.6.2\res
+com.example.arogyanidhi.app-ui-release-53 C:\Users\HP\.gradle\caches\9.0.0\transforms\e381bbd1a0e30e3bd53da9cb5e14d84e\transformed\ui-release\res
+com.example.arogyanidhi.app-lifecycle-runtime-ktx-2.6.2-54 C:\Users\HP\.gradle\caches\9.0.0\transforms\eaff503b4fc8764c7d702210286b4554\transformed\lifecycle-runtime-ktx-2.6.2\res
+com.example.arogyanidhi.app-material-ripple-release-55 C:\Users\HP\.gradle\caches\9.0.0\transforms\ed9aeade5c67b9cf596d36c8d73d7827\transformed\material-ripple-release\res
+com.example.arogyanidhi.app-core-ktx-1.12.0-56 C:\Users\HP\.gradle\caches\9.0.0\transforms\f2947b756a68ea4fb8fd2b56e43f9e0f\transformed\core-ktx-1.12.0\res
+com.example.arogyanidhi.app-animation-release-57 C:\Users\HP\.gradle\caches\9.0.0\transforms\f629c89a7097184ac40b57528b749617\transformed\animation-release\res
+com.example.arogyanidhi.app-ui-tooling-data-release-58 C:\Users\HP\.gradle\caches\9.0.0\transforms\f816898443741754394b39ebc5dac841\transformed\ui-tooling-data-release\res
+com.example.arogyanidhi.app-activity-compose-1.8.1-59 C:\Users\HP\.gradle\caches\9.0.0\transforms\fe4b6ee2189f21fcfded00379704ad46\transformed\activity-compose-1.8.1\res
+com.example.arogyanidhi.app-res-60 C:\Users\HP\AndroidStudioProjects\my kotlin project\app\build\generated\res\processDebugGoogleServices
+com.example.arogyanidhi.app-resValues-61 C:\Users\HP\AndroidStudioProjects\my kotlin project\app\build\generated\res\resValues\debug
+com.example.arogyanidhi.app-packageDebugResources-62 C:\Users\HP\AndroidStudioProjects\my kotlin project\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.example.arogyanidhi.app-packageDebugResources-63 C:\Users\HP\AndroidStudioProjects\my kotlin project\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.example.arogyanidhi.app-merged_res-64 C:\Users\HP\AndroidStudioProjects\my kotlin project\app\build\intermediates\merged_res\debug
+com.example.arogyanidhi.app-debug-65 C:\Users\HP\AndroidStudioProjects\my kotlin project\app\src\debug\res
+com.example.arogyanidhi.app-main-66 C:\Users\HP\AndroidStudioProjects\my kotlin project\app\src\main\res

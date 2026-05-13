@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "956707491801",
+    "firebase_url": "https://arogya-nidhi-eab4e-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "arogya-nidhi-eab4e",
+    "storage_bucket": "arogya-nidhi-eab4e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:956707491801:android:def587f10fa11eb8e2d3c8",
+        "android_client_info": {
+          "package_name": "com.example.arogyanidhi"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBsYLoS1hr9IkQ34Rj63fxeTiIWmiUD2ew"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
